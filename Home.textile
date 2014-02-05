@@ -6,4 +6,4 @@ This project is personal, succeeding a lot of other people's efforts and code:
 Main target of project:
 update vanilla ITH engine module, implementing modern engine support coded by jichi.
 I won't rant here about VNR, let's just say I can't use it. Physically.
-I am not a programmer so all I have do is copy/pasting other people's code (GPL license, if I am not mistaken).
+I am not a programmer so all I can do is copy/pasting other people's code (GPL license, if I am not mistaken).
