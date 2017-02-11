@@ -16,3 +16,7 @@ Copy `C:\WinDDK\7600.16385.1\inc\api\winres.h` into `interactive-text-hooker\ITH
 ===
 
 I recommend releasing some built binaries on your [releases page](https://github.com/AndyScull/interactive-text-hooker/releases). I can provide these if you do not have any conveniently available.
+
+===
+
+Fun fact: `winres.h` is [already in the source tree](https://github.com/AndyScull/interactive-text-hooker/blob/master/include/winres.h), but in the wrong place (it needs to be in `interactive-text-hooker\ITH` instead). Yes, this is the same file as the `C:\WinDDK\7600.16385.1\inc\api\winres.h` that you can acquire from Windows Driver Kit 7.1 7600.16385.1.
