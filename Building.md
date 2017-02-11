@@ -15,7 +15,7 @@ Copy `C:\WinDDK\7600.16385.1\inc\api\winres.h` into `interactive-text-hooker\ITH
 
 ===
 
-I recommend releasing some built binaries on your [releases page](https://github.com/AndyScull/interactive-text-hooker/releases). I can provide these if you do not have any conveniently available.
+I recommend releasing some built binaries on your [releases page](https://github.com/AndyScull/interactive-text-hooker/releases).
 
 ===
 
